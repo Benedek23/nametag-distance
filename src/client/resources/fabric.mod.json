@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nametag_distance",
+  "version": "${version}",
+  "name": "Nametag Distance",
+  "description": "Appends the distance in blocks to player nametags that the vanilla client already renders. Bounded by vanilla visibility (sneak/range/team rules).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nametagdistance.NametagDistanceClient"]
+  },
+  "mixins": [
+    { "config": "nametag_distance.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

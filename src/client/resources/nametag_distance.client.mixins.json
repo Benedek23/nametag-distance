@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "dev.nametagdistance.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "NameTagDistanceMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
